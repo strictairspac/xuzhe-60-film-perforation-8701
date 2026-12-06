@@ -1,0 +1,33 @@
+/* 判片重评模块的全局补充样式；组件私有样式在各 SFC 的 scoped 块中。 */
+
+.grading-page code {
+  font-family: var(--code);
+  font-size: 0.92em;
+  background: var(--panel-strong);
+  border: 1px solid var(--line);
+  padding: 1px 5px;
+  border-radius: 2px;
+}
+
+.grading-page .table-scroll table th small {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.grading-page .app-button.small-button {
+  min-height: 31px;
+  padding-inline: 10px !important;
+  font-size: 12.5px !important;
+}
+
+/* 表格行内的按钮不触发行点击的光标误导已在组件内处理；保证按钮可点 */
+.grading-page .table-scroll .app-button {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 720px) {
+  .grading-page .table-scroll table {
+    font-size: 12.5px;
+  }
+}

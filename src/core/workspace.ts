@@ -1,10 +1,11 @@
 import config from '../../brief.json'
 
 export const meta = config
-export const routes = ['/', '/records', '/workbench', '/handoff'] as const
+export const routes = ['/', '/records', '/workbench', '/handoff', '/grading'] as const
 export const roles = [
   { value: 'operator', label: '录入员' },
   { value: 'reviewer', label: '复核员' },
+  { value: 'teacher', label: '教师' },
   { value: 'reader', label: '访客' },
 ] as const
 
